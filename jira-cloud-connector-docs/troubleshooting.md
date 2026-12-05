@@ -8,9 +8,9 @@ title: Troubleshooting
 
 # Troubleshooting
 
-*Last updated: 2 November 2026 · Rahul Savaikar*
+*Last updated: 6 December 2026 · Rahul Savaikar*
 
-Most problems show up as a message on the connection's **Activity** tab. Find the message below.
+Most problems show up as a message on the connection's **Activity** tab. To find one quickly, set **Show** to *Errors only* or type the issue key into **Containing** and click **Search**. Then find the message below.
 
 | Message | What to do |
 | --- | --- |
@@ -27,6 +27,10 @@ Most problems show up as a message on the connection's **Activity** tab. Find th
 | resolution: Resolution is not on this issue type's screen | The partner changed the resolution without a status change, and your edit screen has no Resolution field. Add it to the edit screen, or ignore this if your workflow sets the resolution. |
 | Set resolution "X" on KEY: the transition to "Y" doesn't allow the default resolution | Information only: the issue moved, with resolution X. To get a different one, allow your default resolution on that transition. |
 | Inbound message failed: Jira POST failed (400) (…: … is required) | The transition to the mapped status has a screen with a required field the partner doesn't send. Remove the screen or the requirement from that transition, or map the status to another one. |
+| KEY: Jira refused customfield_10042 from the partner, so that field was skipped; the rest of the change was applied | Your Jira didn't accept the partner's value for that field (the reason follows in brackets). The other fields and the status were updated. Fix the field's configuration or the value map under **Fields → Values**; the field arrives with its next change, or when the partner clicks **Resync now**. |
+| Couldn't attach file.pdf to KEY: … Ask the partner to attach it again | A file from the partner couldn't be added, for example because the issue left the connected project or the transfer was interrupted for over a day. Ask the partner to attach the file again. |
+| Project key changed from OLD to NEW; syncing continues | Information only: the project's key was changed in Jira, and the connection follows the project. |
+| The issue panel couldn't be switched on for KEY | The app couldn't mark the project, so the *Partner sync* panel doesn't show on its issues. Syncing is not affected. Save the settings again later; if it persists, [contact support](./support.html). |
 | The partner disconnected this connection | Nothing syncs until you pair again; issue links are kept. |
 | Partner's connector speaks protocol vN (this site vM) | The two sites run different app versions. Sync continues; newer features wait until both have updated. |
 | Skipped file.pdf: over the 10 MB limit | Raise **Largest file to send or accept** on the **Project** tab, on both sites. |
@@ -41,6 +45,10 @@ Most problems show up as a message on the connection's **Activity** tab. Find th
 **A change didn't arrive?** Look under **Activity → Failed changes** and click **Retry**, or use **Resync now** in the issue's panel. Click **Reload** at the top right of the Activity tab to see whether the retry went through.
 
 **The Activity tab shows old events?** It doesn't update by itself. Click **Reload** at the top right of the tab; refreshing the browser page instead takes you back to the first connection.
+
+**Looking for an older event?** The tab shows 30 at a time: click **Show older messages** below the log. Events are kept for 30 days.
+
+**No Partner sync panel on an issue?** The panel shows only in connected projects. Check that the issue's project is the one on the connection's **Project** tab; if it is, save the settings once to switch the panel on again.
 
 **A field didn't sync, with no warning under Activity?** The field isn't part of the contract on one side. Run **Check contract**: the field's key must be *mapped* on both sites, and **Values flow** must point the way you expect (*both ways*, or *to peer* / *from peer*). If it says *to peer* only, the partner's direction is **Receive only** or yours is **Send only**. Also check that the key is chosen under **Fields per issue type** on both sites; **Check contract** doesn't compare those.
 

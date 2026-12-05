@@ -8,13 +8,13 @@ title: For Jira users
 
 # For Jira users
 
-*Last updated: 2 November 2026 · Rahul Savaikar*
+*Last updated: 6 December 2026 · Rahul Savaikar*
 
 If your project is connected to a partner, you keep working in Jira as usual: Cloud Connector for Jira copies your changes to the partner's linked issue, and theirs to yours, usually within a minute.
 
 ## The Cloud Connector panel
 
-On every issue of a connected project, open **Partner sync** on the right of the issue view. It shows:
+On every issue of a connected project, open **Partner sync** on the right of the issue view. Issues of other projects don't show it. It shows:
 
 - the partner's linked issue, as a link you can open (if you have access to their site);
 - when the issue last synced, in which direction, and any error;
