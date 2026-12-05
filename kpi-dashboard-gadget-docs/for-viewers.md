@@ -17,7 +17,7 @@ This page explains how to read and use the gadgets on a dashboard. The figures i
 
 | Filter | What it does |
 | --- | --- |
-| Month | One month, by the date your administrator chose or, by default, the assignment date or, without one, the created date. The filter's label shows which. Choose **Custom dates…** for **From** and **To** dates instead: both days are included, and an empty date means no limit. |
+| Month | One month, by the date your administrator chose or, by default, the assignment date or, without one, the created date. The filter's label shows which. Choose **Custom dates…** for **From** and **To** dates instead: both days are included, and an empty date means no limit. The dates stay after a reload or refresh until you select **Clear dates**, **Reset filters** or another month. |
 | Engineer(s) | One or more assignees |
 | Organization(s) | One or more organisations; choose whether tickets need **any** or **all** of them |
 | Status | One or more statuses |
