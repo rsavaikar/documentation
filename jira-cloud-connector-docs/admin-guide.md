@@ -57,6 +57,8 @@ Supported fields: text, paragraph, number, date, date and time, select, radio, m
 
 The field list shows every supported field on your site. Fields on the create screens of your mapped issue types come first; the others are marked *not on a create screen*. You can map those ahead of time, but a field must be on the create screen to fill new issues and on the edit screen to receive updates. Their options aren't known until then, so for a select-type field type the option names under **Values**.
 
+Components and versions (Fix versions, Affects versions, version pickers) match by name: create the same ones on both sites, or map different names under **Values**. A cascading select travels as `Parent > Child`, so map its values in that form, for example `EMEA > Oslo` to `Europe > Oslo`.
+
 Issues that are already linked pick up a newly mapped field the next time that field changes, or when you click **Resync now** in the issue's Cloud Connector panel.
 
 **Resolution** is always offered under **Add field**, even though it isn't on create screens. Map its values under **Values** where names differ, for example your **Fixed** to the partner's **Done**. An incoming resolution is set with the status change when the transition asks for one; without a status change, it needs Resolution on your edit screen. A cleared resolution (for example when the partner reopens the issue) is left to your workflow.
@@ -64,6 +66,8 @@ Issues that are already linked pick up a newly mapped field the next time that f
 ### Statuses tab
 
 Map the partner's statuses to yours, one per line, for example `Resolved = Done`. **Load partner statuses** fetches their names for you. An issue only moves if your workflow allows that transition.
+
+If your issue types use different workflows, start a line with one of your issue types in brackets to use it only for that type, for example `[Bug] Resolved = Fixed`. A line for the type wins over a line without one.
 
 If the transition's screen asks for a **Resolution** and you mapped **Resolution** on the **Fields** tab, the app sets the partner's resolution, translated through **Values**. Otherwise it sets your default resolution. When the transition doesn't allow the default (workflow properties `jira.field.resolution.include` / `exclude`), it sets **Done**, or the first resolution the transition allows, and notes this under **Activity**. Transitions whose screen needs other fields filled in can't be completed automatically; remove the screen or the requirement from those transitions, or map the status to another one.
 

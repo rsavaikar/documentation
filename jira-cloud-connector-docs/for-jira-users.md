@@ -32,6 +32,7 @@ If you can edit the issue, you also see a button:
 - Issues and comments that came from the partner show **Cloud Connector for Jira** as the author. A partner's comment starts with a bold line such as "**Ann Lee wrote on acme.atlassian.net:**".
 - In Service Management projects, partner comments arrive as **internal notes** by default, so your customers don't see them.
 - Both issues get a web link to each other.
+- Editing or deleting a public comment changes or removes the partner's copy too, and so does restricting it to a role or group. Deleting a file you attached removes the partner's copy.
 - Assignee and reporter are not synced: each team assigns work on its own site.
 - When the partner changes the status, your issue moves to the matching status. If your admin mapped Resolution, the partner's resolution comes along; otherwise your own workflow decides it, and if the move asks for one the app picks your default resolution or **Done**.
 

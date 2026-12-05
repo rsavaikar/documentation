@@ -19,6 +19,9 @@ Most problems show up as a message on the connection's **Activity** tab. To find
 | skipped severity: Severity is not on this issue type's screen | Add the field to the issue type's create or edit screen, or remove it from **Fields per issue type**. |
 | KEY has no request type | Choose a request type for that issue type on the **Issue types** tab. |
 | Skipped incoming issue: issue type "x" is not mapped | Map the shared key on the **Issue types** tab, or set a fallback type. |
+| ENG-1 changed to issue type "x", which isn't mapped here | The partner changed the issue's type to one you haven't mapped. Map the key on the **Issue types** tab; the next type change applies. |
+| Jira couldn't change KEY to Bug … move it by hand | The two issue types use different workflows or field configurations, so Jira can't change the type in place. Use **Move** on the issue. |
+| … wasn't sent: the partner's connector is too old for it | Comment edits and deletes, file deletes and issue type changes need app version 2.12 or later on the partner's site. Ask their admin to update. |
 | Peer rejected … (403): Unknown or unpaired connection | The partner disconnected or deleted its connection. Pair again. |
 | Peer rejected … (422): Jira … failed (400). The partner's admin can see why on the Cloud Connector Activity tab | The partner's Jira refused the change, for example a field or transition it doesn't accept. Ask the partner's admin for the reason on their **Activity** tab. |
 | Inbound message failed: Jira POST failed (400) (resolution: The selected resolution cannot be chosen during this action.) | The transition to the mapped status doesn't accept the resolution. Current versions of the app pick one the transition allows, so update the app if you see this. Otherwise, allow your default resolution on that transition (workflow properties `jira.field.resolution.include` / `exclude`), or set the resolution with a post function instead of a screen. Then click **Resync now** on the partner's issue. |
@@ -54,7 +57,7 @@ Most problems show up as a message on the connection's **Activity** tab. To find
 
 **Mapped a field, but linked issues still show the old value?** Updates carry only the fields that changed. Values set before the mapping was saved arrive the next time that field changes, or right away when you click **Resync now** on the sending side's issue.
 
-**Can't find a field in the list?** Every supported field on your site is listed, those on your mapped issue types' create screens first. Fields of unsupported types (users, cascading selects, versions, components) and fields Jira fills itself (Created, Updated) aren't offered. Click **Reload fields from Jira** after creating a field.
+**Can't find a field in the list?** Every supported field on your site is listed, those on your mapped issue types' create screens first. Fields of unsupported types (users, groups) and fields Jira fills itself (Created, Updated) aren't offered. Click **Reload fields from Jira** after creating a field.
 
 **No options under Values?** Jira only lists a select field's options when the field is on a create screen of your mapped issue types. Add it to the screen and click **Reload fields from Jira**, or type the option names with **Add option**.
 

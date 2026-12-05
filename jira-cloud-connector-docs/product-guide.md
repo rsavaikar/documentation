@@ -42,14 +42,17 @@ Everything below works in both directions; each site chooses what it sends and r
 | --- | --- |
 | Issue created (mapped issue type; optionally only with a sync label) | Matching issue created, with web links between the two |
 | Summary or description edited | Same change on the linked issue (description sync can be switched off) |
-| Status changed | Linked issue moves to the mapped status, if its workflow allows; when its screen asks for a resolution, the partner's (if you map Resolution) or one the transition accepts is set |
+| Issue type changed | Linked issue changes to the mapped type when Jira allows it in place; otherwise the admin is asked to move it by hand |
+| Status changed | Linked issue moves to the mapped status (a status map line can apply to one issue type), if its workflow allows; when its screen asks for a resolution, the partner's (if you map Resolution) or one the transition accepts is set |
 | Mapped field changed | Field updated; option values translated through a value map |
 | Labels added or removed | Only those labels are added or removed; the partner's own labels stay |
 | Public comment added | Comment added with "*Name* wrote on *site*:"; an internal note in Service Management projects by default |
+| Comment edited or deleted | The copy is edited or deleted; a comment made restricted is removed from the partner |
 | File attached (both sites opt in) | Same file attached, up to a size limit each site sets (max. 25 MB) |
+| File deleted | The partner's copy is deleted (for files sent from this site) |
 | Issue deleted | Partner's copy is unlinked and gets a comment saying why; it is not deleted |
 
-**Mappable fields:** text, paragraph, number, date, date and time, single select, radio, multi-select, checkboxes, priority, resolution and labels, both system and custom fields. Every supported field on your site can be picked, even before it's on a screen; values arrive once it's on the create or edit screen.
+**Mappable fields:** text, paragraph, number, date, date and time, single select, radio, multi-select, checkboxes, priority, resolution, labels, components, versions and cascading selects, both system and custom fields. Components and versions match by name, so create them on both sites. Every supported field on your site can be picked, even before it's on a screen; values arrive once it's on the create or edit screen.
 
 **Service Management:** issues created from a partner get the request type you choose per issue type, so they appear in queues and on the portal.
 
@@ -68,7 +71,7 @@ A change that still cannot be delivered is kept under **Activity → Failed chan
 
 Only issues in a connected project leave your site, and only to the one partner paired with that connection.
 
-**What is sent:** summary; description (if enabled); issue type and status as shared keys; values of fields you chose to send; new public comments with the author's display name; files, only if you switch attachments on; the issue key and a link for the web link.
+**What is sent:** summary; description (if enabled); issue type and status as shared keys; values of fields you chose to send; public comments with the author's display name, and their edits and deletions; files, only if you switch attachments on; the issue key and a link for the web link.
 
 **What is never sent, whatever the settings:**
 
@@ -130,11 +133,10 @@ We list these openly so you can judge fit before installing.
 | Area | Today |
 | --- | --- |
 | Assignee, reporter and user fields | Not synced: accounts aren't visible across organisations |
-| Cascading select, version and component fields | Not supported yet |
-| Comment edits and deletions | Only new comments sync |
-| File deletions; images inside descriptions | Not synced; embedded images show a placeholder |
-| Changing the issue type of a linked issue | Not synced |
-| Status mapping | One status map per connection, not per issue type |
+| Components and versions | Matched by name; missing ones are not created |
+| Images inside descriptions | Not synced; they show a placeholder |
+| Changing the issue type of a linked issue | Applied when Jira can change it in place; a change that needs a Move (different workflow or fields) is left to the admin |
+| Comment edits and deletes, file deletes, issue type changes | Need app version 2.12 or later on both sites |
 | Resolution | Synced only if you map it on the Fields tab, and set with the status change or on the edit screen. A cleared resolution is left to each site's workflow |
 | Fields mapped after issues are linked | Their values arrive on the next change of that field, or with **Resync now** |
 | Transition screens with other required fields | Can't be completed automatically; the change fails with Jira's reason on the Activity tab |
