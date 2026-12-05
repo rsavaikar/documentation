@@ -10,7 +10,7 @@ redirect_from:
 
 # Privacy policy – Silverfox Labs
 
-*Last updated: 23 November 2026 · Rahul Savaikar*
+*Last updated: 6 December 2026 · Rahul Savaikar*
 
 This policy covers the free Atlassian Cloud apps published by Rahul Savaikar ("we"), each built on Atlassian Forge:
 
@@ -38,7 +38,8 @@ Issue content is sent only to the partner site your administrator paired with, a
 | Connection settings, mappings and the pairing secret | Run the connection | App storage on your site (the secret in encrypted storage) | Until the connection is deleted or the app is uninstalled |
 | Issue links (issue ids and keys on both sites) and each issue's last sync result | Know which issues belong together; show the issue panel | App storage on your site | Until the issue or connection is deleted, or the app is uninstalled |
 | Activity log: issue keys, file names, comment authors' display names, error messages, including Jira's reason when it rejects a change | Let your administrators see what happened | App storage on your site, shown only to your Jira administrators | 30 days |
-| Ids of processed messages, with their result | Avoid duplicates when a message is retried | App storage on your site | 2 days |
+| Ids of processed messages, with their result, and markers for issues and comments being created | Avoid duplicates when a message is retried | App storage on your site | 2 days; markers 5 minutes |
+| A marker on each connected project (a project property saying it is connected; no personal data) | Show the issue panel only in connected projects | Your Jira site | Until the connection lets the project go |
 | Operational log lines: issue keys, ids, what failed and the status code; never people's names, file names, queries or Jira's error text | Diagnose problems | Atlassian's Forge logging | As set by Atlassian |
 
 The app never sends comments restricted to a group or role, internal notes in Jira Service Management projects, or issues with an issue security level. It does not process user account details.

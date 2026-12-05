@@ -8,7 +8,7 @@ title: Product guide
 
 # Cloud Connector for Jira – Product guide
 
-*Last updated: 2 November 2026 · Rahul Savaikar*
+*Last updated: 6 December 2026 · Rahul Savaikar*
 
 Cloud Connector for Jira keeps one project on your Jira Cloud site in sync with one project on a customer's or partner's Jira Cloud site: issues, fields, statuses, comments and files, both ways, without sharing any credentials. This guide explains what the app does, how it protects your data and how to get started.
 
@@ -89,6 +89,7 @@ Only issues in a connected project leave your site, and only to the one partner 
 | Isolation | Each partner connection has its own project, settings and secret; partners never see each other's issues. |
 | No personal data in logs | Operational logs record issue keys, ids, what failed and the status code, never people's names, file names, queries or Jira's error text. Jira's reasons are shown only to your administrators on the Activity tab. |
 | Nothing extra to the partner | When your Jira rejects a change from the partner, the partner learns only that it failed and the status code. |
+| No duplicates | A change that is retried, or sent again while the first attempt is still being processed, is applied once. |
 | Pairing only with Cloud Connector | A pairing code is accepted only if it points to a Cloud Connector address on Atlassian's Forge platform. |
 | Disconnect any time | Disconnecting tells the partner and stops all exchange immediately. |
 
@@ -102,11 +103,14 @@ The app needs Jira Cloud on both sites, and a Jira administrator on each side to
 | --- | --- |
 | `read:jira-work` | Read issues, comments, fields, issue types and statuses of the connected project |
 | `write:jira-work` | Create and update issues, add comments, move issues between statuses, add web links |
+| `manage:jira-project` | Mark the connected project, so the issue panel shows only in connected projects. Jira requires this permission for project properties; the app changes no other project setting |
 | `read:servicedesk-request` | List a Service Management project's request types, so incoming issues get one |
 | `storage:app` | Store connections, settings, issue links and the activity log |
 | Outbound calls to the partner's Forge web trigger | Send messages to the paired site; Atlassian hosts the web trigger |
 
 The partner installs the same app on their own site; nothing needs to be installed outside Jira.
+
+Version 3.0 added `manage:jira-project`. A Jira administrator on each site approves the update under **Apps → Manage your apps**. Until then, that site keeps running the previous version, which still syncs with the new one.
 
 ## Getting started
 
