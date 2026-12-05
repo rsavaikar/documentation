@@ -7,9 +7,20 @@ title: Release notes
 
 # KPI Dashboard Gadget – Release notes
 
-*Last updated: 24 November 2026 · Rahul Savaikar*
+*Last updated: 5 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5. None of these releases needed new permissions.
+
+## 5 December 2026
+
+**KPI Dashboard and SLA Overview: custom dates.** The Month list has a new option, **Custom dates…**, that shows **From** and **To** dates under the filters, for periods such as a quarter or the last six weeks:
+
+- Both days are included, and an empty date means no limit.
+- Tickets are dated by the same field as the Month list (the chosen month field, else the assignment date, else the created date).
+- Switching from a month starts the dates on that month.
+- In SLA Overview the trend shows the months in the period; captions and exports name the dates.
+
+**All gadgets: filter dropdowns.** Engineer(s), Organization(s), Status and Priority open as a dropdown under their own button, over the gadget, instead of as a box below the filters. A click outside, Escape or **Done** closes them.
 
 ## 24 November 2026
 

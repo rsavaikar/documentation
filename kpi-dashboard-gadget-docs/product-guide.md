@@ -49,7 +49,7 @@ Typical uses:
 | Key figures | Tickets, closed tickets, average response time, average resolution time, first-response SLA met, resolution SLA met (if a resolution SLA is chosen), CSAT satisfied, open tickets, stale tickets, tickets resolved in the last 7 days, and **Black hole tickets** (if black hole statuses are set). The response figure also says how many tickets were measured, excluded or have no first response date. |
 | Charts | Monthly ticket trend; tickets by engineer, split by status; tickets by organisation, with a share-of-tickets pie; CSAT score distribution and monthly CSAT trend |
 | Tables | Engineer performance; recently resolved (last 7 days); CSAT by engineer |
-| Filters | Month; engineers; organisations (tickets with any or all of them); status; request scope, if a scope field is set |
+| Filters | Month or custom From and To dates; engineers; organisations (tickets with any or all of them); status; request scope, if a scope field is set |
 | Drill-down | Click a bar, segment, point, slice, engineer or key to open those tickets in Jira's issue search |
 | Exports | Each chart as PNG (with its filters and date); engineer performance and recently resolved as CSV |
 
@@ -71,7 +71,7 @@ Typical uses:
 | Key figures | For each SLA: met %, breached %, median time with the 90th percentile; open tickets past target; open tickets at risk (a set share of the target used, 80% by default) |
 | Charts | SLA met per month, one line per SLA; with a month selected, SLA met per week of that month (days 1–7, 8–14, 15–21, 22–28 and 29 to the end). Three more charts for the SLA chosen under **Charts show**: open tickets by SLA status (past target, about to breach, at risk, on track); how close measured tickets came to the target; and met vs breached by organisation (the 10 busiest, with **Load more**, or the organisations you choose) |
 | Tables | SLA by priority (your Jira priorities, with the goals applied); SLA by organisation, with each customer's **Goal**, **About to breach** within 4, 8 or 24 hours and **Past target**; SLA by engineer; open tickets past or near their target, worst first, with each ticket's Jira status. SLA by organisation and the at-risk list show 10 rows at a time, with **Load more**. |
-| Filters | Month; engineers; priorities; organisations (tickets with any or all of them) |
+| Filters | Month or custom From and To dates; engineers; priorities; organisations (tickets with any or all of them) |
 | Drill-down | Click a count, a point, an organisation, an engineer or a key to open those tickets in Jira |
 | Exports | Each section as PNG; SLA by priority, SLA by organisation, SLA by engineer and the at-risk list as CSV, with **Export CSV** beside **Export PNG** |
 
@@ -88,7 +88,7 @@ All three gadgets load up to 4,000 tickets and refresh every 15, 30 or 60 minute
 | First-response SLA, without one | Response time within the target for the ticket's priority: Highest, Critical, High and Medium use the urgent target (2 hours by default); Lowest, Low and Trivial use the other target (24 hours by default). Elapsed time, not business hours. |
 | Resolution SLA | Jira's own result from the chosen SLA, counted the same way. Shown only when one is chosen. |
 | CSAT | Ratings 1–5 only; 4 or 5 is satisfied, 1 or 2 dissatisfied |
-| Month | The month of the **Month based on** field if one is chosen, else the assignment month, else the created month |
+| Month | The month of the **Month based on** field if one is chosen, else the assignment month, else the created month. **Custom dates…** in the Month list shows **From** and **To** dates under the filters instead: both days are included, an empty date means no limit, and tickets are dated by the same field |
 | Stale | Open, by Jira's status category, and not updated for 14 days or more |
 | Customer (Partner Case Overview) | Each organisation on the ticket that doesn't start with the partner prefix |
 | Black hole tickets | Open tickets in the chosen black hole statuses (for example Waiting for Development) not updated for the chosen number of days (90 by default), out of all open tickets in those statuses, and how many of them have no issue link. Ignores the Month filter. |
@@ -110,7 +110,7 @@ Response and resolution times are elapsed time from Jira fields, while a Jira SL
 | At risk | Open, within target, with at least the set share of the target used (80% by default) |
 | About to breach | Open, within target, with less than 4, 8 or 24 hours left on the SLA's own clock |
 | Past target | Open and already over the target; it will breach |
-| Month | As in KPI Dashboard. Met, breached and median follow it. The trend shows every month with **All months**, and the weeks of the chosen month otherwise, by the same date. At-risk, about-to-breach and past-target figures ignore it. |
+| Month | As in KPI Dashboard. Met, breached and median follow it. The trend shows every month with **All months**, the months in the period with custom dates, and the weeks of the chosen month otherwise, by the same date. At-risk, about-to-breach and past-target figures ignore it. |
 
 ## Security, privacy and data
 
