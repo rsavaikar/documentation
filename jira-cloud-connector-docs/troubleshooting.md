@@ -4,7 +4,7 @@ redirect_from: /troubleshooting.html
 title: Troubleshooting
 ---
 
-[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For Jira users](./for-jira-users.html) · [Troubleshooting](./troubleshooting.html) · [Support](./support.html)
+[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For Jira users](./for-jira-users.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html) · [Support](./support.html)
 
 # Troubleshooting
 
@@ -22,6 +22,7 @@ Most problems show up as a message on the connection's **Activity** tab. To find
 | ENG-1 changed to issue type "x", which isn't mapped here | The partner changed the issue's type to one you haven't mapped. Map the key on the **Issue types** tab; the next type change applies. |
 | Jira couldn't change KEY to Bug … move it by hand | The two issue types use different workflows or field configurations, so Jira can't change the type in place. Use **Move** on the issue. |
 | … wasn't sent: the partner's connector is too old for it | Comment edits and deletes, file deletes and issue type changes need app version 3.1 or later on the partner's site. Ask their admin to update. |
+| Not sending comment … the app can't read it (restricted or deleted) | The comment was restricted to a group or role the app isn't in, or deleted, before it could be sent or after an edit. An edited comment the app can no longer read is removed from the partner's issue. |
 | Peer rejected … (403): Unknown or unpaired connection | The partner disconnected or deleted its connection. Pair again. |
 | Peer rejected … (422): Jira … failed (400). The partner's admin can see why on the Cloud Connector Activity tab | The partner's Jira refused the change, for example a field or transition it doesn't accept. Ask the partner's admin for the reason on their **Activity** tab. |
 | Inbound message failed: Jira POST failed (400) (resolution: The selected resolution cannot be chosen during this action.) | The transition to the mapped status doesn't accept the resolution. Current versions of the app pick one the transition allows, so update the app if you see this. Otherwise, allow your default resolution on that transition (workflow properties `jira.field.resolution.include` / `exclude`), or set the resolution with a post function instead of a screen. Then click **Resync now** on the partner's issue. |
@@ -33,7 +34,7 @@ Most problems show up as a message on the connection's **Activity** tab. To find
 | KEY: Jira refused customfield_10042 from the partner, so that field was skipped; the rest of the change was applied | Your Jira didn't accept the partner's value for that field (the reason follows in brackets). The other fields and the status were updated. Fix the field's configuration or the value map under **Fields → Values**; the field arrives with its next change, or when the partner clicks **Resync now**. |
 | Couldn't attach file.pdf to KEY: … Ask the partner to attach it again | A file from the partner couldn't be added, for example because the issue left the connected project or the transfer was interrupted for over a day. Ask the partner to attach the file again. |
 | Project key changed from OLD to NEW; syncing continues | Information only: the project's key was changed in Jira, and the connection follows the project. |
-| The issue panel couldn't be switched on for KEY | The app couldn't mark the project, so the *Partner sync* panel doesn't show on its issues. Syncing is not affected. Save the settings again later; if it persists, [contact support](./support.html). |
+| The issue panel couldn't be switched on for KEY, or Couldn't switch on the issue panel for project KEY | The app couldn't mark the project, so the *Partner sync* panel doesn't show on its issues. Syncing is not affected. Save the settings again later; if it persists, [contact support](./support.html). |
 | The partner disconnected this connection | Nothing syncs until you pair again; issue links are kept. |
 | Partner's connector speaks protocol vN (this site vM) | The two sites run different app versions. Sync continues; newer features wait until both have updated. |
 | Skipped file.pdf: over the 10 MB limit | Raise **Largest file to send or accept** on the **Project** tab, on both sites. |
