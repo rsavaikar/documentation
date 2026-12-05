@@ -47,7 +47,7 @@ Everything below works in both directions; each site chooses what it sends and r
 | Mapped field changed | Field updated; option values translated through a value map |
 | Labels added or removed | Only those labels are added or removed; the partner's own labels stay |
 | Public comment added | Comment added with "*Name* wrote on *site*:"; an internal note in Service Management projects by default |
-| Comment edited or deleted | The copy is edited or deleted; a comment made restricted is removed from the partner |
+| Comment edited or deleted | The copy is edited or deleted. Restricting a comment after it was sent doesn't remove the copy (Jira doesn't tell the app); delete it instead |
 | File attached (both sites opt in) | Same file attached, up to a size limit each site sets (max. 25 MB) |
 | File deleted | The partner's copy is deleted (for files sent from this site) |
 | Issue deleted | Partner's copy is unlinked and gets a comment saying why; it is not deleted |
