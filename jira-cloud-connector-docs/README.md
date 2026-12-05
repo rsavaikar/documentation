@@ -11,6 +11,7 @@ Source of the public documentation for **Cloud Connector for Jira**, published w
 | Install | `install.md` |
 | For Jira users | `for-jira-users.md` |
 | Troubleshooting | `troubleshooting.md` |
+| Release notes | `release-notes.md` |
 | Support | `support.md` |
 | End-user terms | `end-user-terms.md` |
 

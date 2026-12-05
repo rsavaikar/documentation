@@ -7,7 +7,7 @@ title: Cloud Connector for Jira Documentation
 
 # Cloud Connector for Jira Documentation
 
-*Last updated: 28 October 2026 · Rahul Savaikar*
+*Last updated: 6 December 2026 · Rahul Savaikar*
 
 Connect Jira Cloud projects across organisations and synchronise issues, fields, statuses, comments and attachments without sharing credentials.
 
@@ -17,6 +17,7 @@ Connect Jira Cloud projects across organisations and synchronise issues, fields,
 - [Admin guide](./admin-guide.html) — Installation, pairing, configuration and maintenance.
 - [For Jira users](./for-jira-users.html) — Everyday use and the Partner sync panel.
 - [Troubleshooting](./troubleshooting.html) — Common messages, synchronisation problems and solutions.
+- [Release notes](./release-notes.html) — What changed in each update.
 
 ## Support and policies
 
