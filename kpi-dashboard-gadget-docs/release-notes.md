@@ -20,6 +20,8 @@ Updates install automatically. If a dashboard still shows the previous version, 
 - Switching from a month starts the dates on that month.
 - In SLA Overview the trend shows the months in the period; captions and exports name the dates.
 
+**All gadgets: filter dropdowns.** Engineer(s), Organization(s), Status and Priority open as a dropdown under their own button, over the gadget, instead of as a box below the filters. A click outside, Escape or **Done** closes them.
+
 ## 24 November 2026
 
 **SLA Overview: three new charts**, for the SLA chosen under **Charts show** (first response, resolution or response after assignment):
