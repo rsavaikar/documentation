@@ -65,9 +65,9 @@ The figures fit on one row on a wide gadget and wrap onto more rows on a narrowe
 | Figure or section | Meaning |
 | --- | --- |
 | Open cases | Open tickets, and how many customers they belong to |
-| High / critical open cases | Open tickets with priority Highest, Critical or High |
+| High / critical open cases | Open tickets with priority Highest, Critical or High. Click the number to open them in Jira. |
 | Average age of open cases | From created date to now |
-| Stale cases | Open and not updated for 14 days or more |
+| Stale cases | Open and not updated for 14 days or more. Click the number to open them in Jira. |
 | Resolved, last 7 days | Needs resolved tickets in the gadget's query, for example `resolved >= -7d` |
 | Open cases per customer | Pie; a ticket with several customers counts under each. Click a slice to open those tickets in Jira. |
 | Open cases per customer, by status | Busiest customers first. Click a segment to open those tickets. |
