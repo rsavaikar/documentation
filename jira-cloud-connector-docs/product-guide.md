@@ -139,7 +139,7 @@ We list these openly so you can judge fit before installing.
 | Components and versions | Matched by name; missing ones are not created |
 | Images inside descriptions | Not synced; they show a placeholder |
 | Changing the issue type of a linked issue | Applied when Jira can change it in place; a change that needs a Move (different workflow or fields) is left to the admin |
-| Comment edits and deletes, file deletes, issue type changes | Need app version 2.12 or later on both sites |
+| Comment edits and deletes, file deletes, issue type changes | Need app version 3.1 or later on both sites |
 | Resolution | Synced only if you map it on the Fields tab, and set with the status change or on the edit screen. A cleared resolution is left to each site's workflow |
 | Fields mapped after issues are linked | Their values arrive on the next change of that field, or with **Resync now** |
 | Transition screens with other required fields | Can't be completed automatically; the change fails with Jira's reason on the Activity tab |
