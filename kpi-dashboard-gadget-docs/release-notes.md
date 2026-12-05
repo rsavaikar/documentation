@@ -19,6 +19,7 @@ Updates install automatically. If a dashboard still shows the previous version, 
 - Tickets are dated by the same field as the Month list (the chosen month field, else the assignment date, else the created date).
 - Switching from a month starts the dates on that month.
 - In SLA Overview the trend shows the months in the period; captions and exports name the dates.
+- The dates stay after a page reload or refresh, for each gadget in your browser, until you clear them, press **Reset filters** or choose another month.
 
 **All gadgets: filter dropdowns.** Engineer(s), Organization(s), Status and Priority open as a dropdown under their own button, over the gadget, instead of as a box below the filters. A click outside, Escape or **Done** closes them.
 
