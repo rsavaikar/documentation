@@ -7,7 +7,7 @@ title: Release notes
 
 # KPI Dashboard Gadget – Release notes
 
-*Last updated: 5 December 2026 · Rahul Savaikar*
+*Last updated: 7 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5. None of these releases needed new permissions.
 
@@ -90,10 +90,28 @@ Each chart follows the filters, opens its tickets in Jira when clicked, and expo
 - Use Jira Service Management's own SLA results for first response and resolution in KPI Dashboard.
 - The key figures fit on one row on wide gadgets.
 - The set-up message points to **Configure**.
+- New gadgets start with neutral defaults: no field names or organisation prefixes are filled in, and filters that have nothing to show are hidden.
+- Response time labels follow the assignment date setting: without an assignment date field they say "response time", not "response after assignment".
+- Partner Case Overview's settings show only what it uses: the partner and customer prefixes.
 
 ## 29 October 2026
 
-Security review fixes, and settings that no longer depend on one Jira site.
+**Security review fixes**
+
+- Two permissions the app didn't use were removed, so it now asks for less access.
+- Error messages no longer quote the gadget's JQL query.
+- Settings and filter values are checked before use, and CSV exports write cells a spreadsheet could run as a formula as plain text.
+
+**Settings per gadget.** Field names, organisation prefixes and other site-specific values are set in each gadget's settings instead of being built in, so the app works on any Jira site.
+
+## 16 October 2026
+
+**First release**, with two gadgets for Jira dashboards:
+
+- **KPI Dashboard:** key figures, a monthly ticket trend, tickets by engineer and by organisation, engineer performance, recently resolved tickets and customer satisfaction (CSAT), with filters for month, engineer, organisation, status and request scope.
+- **Partner Case Overview:** open cases per customer and by status, high and critical priority cases, stale cases and recently resolved cases, filtered by partner or organisation.
+
+Choose each gadget's tickets with a JQL query or saved filter; Jira decides which of them each viewer may see.
 
 ---
 
