@@ -10,6 +10,7 @@ Source of the public documentation for **Portal Fields for JSM Cloud**, publishe
 | Admin guide | `admin-guide.md` |
 | For portal customers | `for-customers.md` |
 | Troubleshooting | `troubleshooting.md` |
+| Release notes | `release-notes.md` |
 | Support | `support.md` |
 | End-user terms | `end-user-terms.md` |
 

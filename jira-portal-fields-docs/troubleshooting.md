@@ -3,11 +3,11 @@ layout: default
 title: Troubleshooting
 ---
 
-[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For portal customers](./for-customers.html) · [Troubleshooting](./troubleshooting.html) · [Support](./support.html)
+[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For portal customers](./for-customers.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html) · [Support](./support.html)
 
 # Troubleshooting
 
-*Last updated: 28 October 2026 · Rahul Savaikar*
+*Last updated: 8 December 2026 · Rahul Savaikar*
 
 ## Messages
 
@@ -36,13 +36,19 @@ title: Troubleshooting
 4. Reload the page (Ctrl+F5) after changing settings or after an app update.
 
 **A customer can't find a request in the report.**
-Check the filters: **Open requests** hides resolved requests, and **Created by me** hides requests others created. If the request is in a project where the app is off, the report says so at the top.
+The report opens with the customer's last filters, so check them first, or click **Clear filters**. Also check the filters: **Open requests** hides resolved requests, and **Created by me** hides requests others created. If the request is in a project where the app is off, the report says so at the top.
 
 **A field I want isn't in the column picker.**
 The standard columns (Type, Reference, Summary, Status, Service project, Requester) are always shown, so they aren't in the list. Untick **Only fields used on this project's request types** to see fields that aren't on a portal form. Assets fields and some system fields, such as attachments, comments and description, aren't supported.
 
 **My settings don't take effect.**
 Click **Save**; settings apply only once saved. **Save** stays greyed out until something has changed.
+
+**The "waiting for your reply" line doesn't appear, or doesn't count a request.**
+It counts the customer's own open requests in a status named like "Waiting for customer" (also "Awaiting your reply", "Pending customer", or the Norwegian, German and Arabic equivalents), in portals where the app is on. A status with another name, such as "Pending", isn't counted: rename it, or tell us the name you use. The line shows nothing when no request waits.
+
+**An SLA shows "0m left".**
+That's the time Jira reports as left on the SLA. It turns to **Breached** or **Met** when Jira records the result.
 
 **The Charts button is missing.**
 No chart is ticked under **Charts** in the project's settings.
