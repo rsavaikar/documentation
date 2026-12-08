@@ -10,7 +10,7 @@ redirect_from:
 
 # Privacy policy – Silverfox Labs
 
-*Last updated: 6 December 2026 · Rahul Savaikar*
+*Last updated: 8 December 2026 · Rahul Savaikar*
 
 This policy covers the free Atlassian Cloud apps published by Rahul Savaikar ("we"), each built on Atlassian Forge:
 
@@ -60,12 +60,12 @@ The app reads request data from Jira when someone opens the report and shows it 
 | Extra fields your administrators enabled, for example priority, assignee, organisations, SLA times or custom fields | Show the extra columns and charts | Read from your Jira site and shown to the same user | Not stored by the app |
 | Exports (CSV, Excel, PDF, PNG, JPG) | Let the user save the report or a chart | Created in the user's browser and saved to their device; not sent anywhere | On the user's device, under their organisation's control |
 | App settings: which projects use the app, chosen fields and charts, export and visibility options | Run the app as your administrators configured it | App storage on your site | Until changed, or the app is uninstalled |
-| Column layout: the user's Atlassian account ID, column order, hidden columns and when it was last changed | Keep each user's layout across browsers and devices | App storage on your site | While the app is installed; see below |
+| Column layout and report filters: the user's Atlassian account ID, column order, hidden columns, last filters (status, whose requests, service project, request type) and when they were last changed | Keep each user's layout and filters across browsers and devices | App storage on your site | While the app is installed; see below |
 | Operational log lines: an error reference, which part of the app failed, the status code and Jira's error message with the names and values it quotes removed; load times and counts | Diagnose problems | Atlassian's Forge logging | As set by Atlassian |
 
 **Who sees what:** your users see only requests that Jira already lets them see on the portal, and only the fields your administrators enabled. If a project administrator switches on "Show all requests", every customer who can open that project's portal sees all of its requests, with the reporter's name, except requests with an issue security level, which stay visible only to those Jira allows. This setting is off by default.
 
-**Personal data:** the column layouts are the only personal data the app stores. As Atlassian requires, the app reports the stored account IDs to Atlassian every week and erases the layouts of accounts that have been closed. Users can also remove their own layout at any time with **Reset to default columns**.
+**Personal data:** the column layouts and filters are the only personal data the app stores. As Atlassian requires, the app reports the stored account IDs to Atlassian every week and erases the layouts of accounts that have been closed. Users can reset their own layout at any time with **Reset to default columns**, and their filters with **Clear filters**.
 
 **Your choices:** administrators decide which projects use the app and which fields, charts and exports customers get. Users choose their own columns and can reset them.
 

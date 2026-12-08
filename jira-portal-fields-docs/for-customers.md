@@ -7,7 +7,7 @@ title: For portal customers
 
 # For portal customers
 
-*Last updated: 3 November 2026 · Rahul Savaikar*
+*Last updated: 8 December 2026 · Rahul Savaikar*
 
 Your service provider has added an **Advanced request report** to their customer portal. It shows your requests with more details than the standard list, and lets you sort, filter, export and chart them.
 
@@ -20,6 +20,8 @@ Your service provider has added an **Advanced request report** to their customer
 2. Under the page title, find **Advanced request report**.
 3. Click **Open report** for the list, or **Charts** for charts.
 
+When some of your requests are waiting for your reply, the section says so, for example **2 of your requests are waiting for your reply**. Click that line to open the report showing just those requests.
+
 If you don't see the section, your provider hasn't switched it on for the portals you use.
 
 ## The request list
@@ -30,14 +32,21 @@ If you don't see the section, your provider hasn't switched it on for the portal
 | To | Do this |
 | --- | --- |
 | Find a request | Type in **Request contains…**; it searches every visible column |
-| Show open or closed requests | Choose **Open requests**, **Closed requests** or **Any status** |
+| Show open or closed requests | Choose **Open requests**, **Waiting for customer**, **Closed requests** or **Any status** |
 | Choose whose requests | **All requests I can see**, **Created by me**, **Where I'm a participant** or **Shared with my organizations** |
 | Narrow to a portal or request type | Use the service project and request type lists |
 | Sort | Click a column heading; click again to reverse |
 | Open a request | Click its reference, for example SUP-1042; it opens in a new tab |
+| Start again | **Clear filters** brings back the standard filters and empties the search |
 | Save the list | **Export CSV** or **Export Excel** saves the filtered list, with your columns, to your computer |
 
-The list shows 50 requests per page; use **Previous** and **Next** to move between pages.
+The list shows 50 requests per page; use **Previous** and **Next** to move between pages. The report remembers your filters, so it opens the way you left it, on any computer.
+
+**Reading the list**
+
+- **Status** is coloured as in the portal: grey for not started, blue for in progress, green for done, and yellow when a request is waiting for your reply.
+- **SLA columns**, such as Time to first response, show **Met** or **Breached** once the target is reached, the time left while it runs (for example **2h left**), or **Paused**. Point at the column heading for an explanation.
+- **Reference** stays in view when you scroll the table sideways.
 
 ## Your columns
 

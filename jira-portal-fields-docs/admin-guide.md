@@ -93,7 +93,8 @@ The section shows only on the **Requests** page, not on request pages, the porta
 - **Turning a project off:** untick the first box and save. The section then disappears for that project's customers. Customers with requests in it see a note in the report that those requests aren't shown.
 - **Turning everything off at once:** in Jira settings → Apps → Portal Fields for JSM Cloud, tick **Turn off Portal Fields for JSM Cloud on all portals** and save. This overrides every project; untick it and save to restore them as they were.
 - **Updates** are installed by Atlassian automatically. If an update needs new permissions, a Jira administrator approves it under **Apps → Manage apps**.
-- **Customers' column layouts** are saved per account. Customers can reset their own layout; layouts of closed Atlassian accounts are erased automatically.
+- **Customers' column layouts and report filters** are saved per account. Customers can reset their own (**Reset to default columns**, **Clear filters**); those of closed Atlassian accounts are erased automatically.
+- **Waiting for customer** goes by status name: statuses named like "Waiting for customer" (also in Norwegian, German and Arabic) count. Use such a name for the status where you wait for the customer, so the portal section can show customers what needs their reply.
 - **Uninstalling** under **Apps → Manage apps** removes all of the app's settings and stored layouts from your site.
 
 ---
