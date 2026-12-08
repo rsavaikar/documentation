@@ -3,7 +3,7 @@ layout: default
 title: For portal customers
 ---
 
-[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For portal customers](./for-customers.html) · [Troubleshooting](./troubleshooting.html) · [Support](./support.html)
+[Home](./) · [Product guide](./product-guide.html) · [Admin guide](./admin-guide.html) · [For portal customers](./for-customers.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html) · [Support](./support.html)
 
 # For portal customers
 
@@ -43,6 +43,9 @@ If you don't see the section, your provider hasn't switched it on for the portal
 The list shows 50 requests per page; use **Previous** and **Next** to move between pages. The report remembers your filters, so it opens the way you left it, on any computer.
 
 **Reading the list**
+
+![The request report with coloured statuses: Open in grey, Waiting for support in blue and Waiting for customer in yellow](./assets/images/report-status-colours.png)
+*Example with test data; names blurred.*
 
 - **Status** is coloured as in the portal: grey for not started, blue for in progress, green for done, and yellow when a request is waiting for your reply.
 - **SLA columns**, such as Time to first response, show **Met** or **Breached** once the target is reached, the time left while it runs (for example **2h left**), or **Paused**. Point at the column heading for an explanation.
