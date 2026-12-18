@@ -6,17 +6,18 @@ redirect_from:
   - /jira-portal-fields-docs/sla.html
 ---
 
-[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
+[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Project Reports for Jira Cloud](./jira-project-reports-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
 
 # Support SLA – Silverfox Labs
 
-*Last updated: 4 November 2026 · Rahul Savaikar*
+*Last updated: 18 December 2026 · Rahul Savaikar*
 
 This statement describes the support you can expect for the free Atlassian Cloud apps published by Rahul Savaikar ("we"):
 
 - [Cloud Connector for Jira](./jira-cloud-connector-docs/)
 - [Portal Fields for JSM Cloud](./jira-portal-fields-docs/)
 - [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/)
+- [Project Reports for Jira Cloud](./jira-project-reports-docs/)
 
 It covers how to reach us, when we respond, and how we handle security issues. The same terms apply to every app; where an app differs, its section below says so.
 
@@ -81,9 +82,14 @@ Every app runs entirely on Atlassian's Forge platform. Its availability depends 
 - **Critical** includes the gadgets failing to load for all users of a site, and a viewer seeing tickets their Jira permissions don't allow.
 - Not covered: the gadgets' queries, fields and targets, which dashboard owners set, and differences between the gadgets' elapsed-time figures and Jira's SLA calendars. Without a Jira SLA chosen, SLA figures are elapsed time; with one chosen, they show Jira's own result.
 
+### Project Reports for Jira Cloud
+
+- **Critical** includes the gadget failing to load for all users of a site, and a viewer seeing issues their Jira permissions don't allow.
+- Not covered: the gadget's projects, queries and fields, which the person who adds it sets, and differences between its cycle time and other definitions of when work starts.
+
 ## Changes
 
-We may update this statement; the date at the top shows the latest version. Each app's end-user terms continue to apply: [Cloud Connector for Jira](./jira-cloud-connector-docs/end-user-terms.html) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/end-user-terms.html) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/end-user-terms.html).
+We may update this statement; the date at the top shows the latest version. Each app's end-user terms continue to apply: [Cloud Connector for Jira](./jira-cloud-connector-docs/end-user-terms.html) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/end-user-terms.html) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/end-user-terms.html) · [Project Reports for Jira Cloud](./jira-project-reports-docs/end-user-terms.html).
 
 ---
 

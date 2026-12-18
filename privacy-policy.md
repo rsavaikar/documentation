@@ -6,17 +6,18 @@ redirect_from:
   - /jira-portal-fields-docs/privacy-policy.html
 ---
 
-[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
+[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Project Reports for Jira Cloud](./jira-project-reports-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
 
 # Privacy policy – Silverfox Labs
 
-*Last updated: 8 December 2026 · Rahul Savaikar*
+*Last updated: 18 December 2026 · Rahul Savaikar*
 
 This policy covers the free Atlassian Cloud apps published by Rahul Savaikar ("we"), each built on Atlassian Forge:
 
 - [Cloud Connector for Jira](#cloud-connector-for-jira) keeps a Jira project on your site in sync with a project on a partner's Jira site.
 - [Portal Fields for JSM Cloud](#portal-fields-for-jsm-cloud) shows request fields in a report and charts on your Jira Service Management customer portal.
 - [KPI Dashboard Gadget](#kpi-dashboard-gadget) shows support figures and partner case overviews in gadgets on your Jira dashboards.
+- [Project Reports for Jira Cloud](#project-reports-for-jira-cloud) shows management and customer reports on Jira projects in a gadget on your Jira dashboards.
 
 It explains what data each app handles, where it goes and how long it is kept. The principles below apply to every app; each app's section lists its own data.
 
@@ -95,6 +96,30 @@ The gadgets read tickets from your Jira site as the person viewing the dashboard
 
 **Security:** the app has one permission, `read:jira-work`, and only reads from Jira. Error messages show no technical details, and CSV exports neutralise cells that a spreadsheet could run as formulas.
 
+## Project Reports for Jira Cloud
+
+The gadget reads issues from your Jira site as the person viewing the dashboard and shows the figures in that person's browser.
+
+| Data | Purpose | Where it goes | Kept for |
+| --- | --- | --- | --- |
+| Issue details: key, summary, status, issue type, priority, assignee's and reporter's display names, created, updated, resolved and due dates, components, fix versions, labels, sprints, parent, and time tracking | Calculate and show the key figures, trend, breakdowns and issue list | Read from your Jira site and shown only to the user viewing the dashboard | Not stored by the app; it lives in Jira |
+| Values of the group-by field and any extra fields chosen in the settings | Group the customer view and add columns to exports | Read from your Jira site and shown to the same user | Not stored by the app |
+| Status history (only when cycle time is on) | Find when work on each issue started | Read by the app's Forge function; only that date is passed to the browser, never the history | Not stored by the app |
+| Comments: author's display name, date and text as plain text (only when the gadget's settings switch them on) | Add comments to CSV and Excel exports | Read when a user exports, as that user, and placed in the export in their browser. Internal comments and comments with restricted visibility are left out unless the settings include them | Not stored by the app |
+| Attachment details: file name, size, author's display name, date and link, never the file itself (only when switched on) | Add an attachment list to CSV and Excel exports | Read when a user exports, as that user, and placed in the export in their browser | Not stored by the app |
+| Names and keys of projects, and names of saved filters (gadget settings) | List the projects and filters to choose from | Read when the settings open and shown to the person editing the gadget | The chosen projects, filter or JQL are saved with the gadget's settings |
+| Gadget settings: projects, saved filter or JQL, title, period, group-by and extra fields, export options and refresh interval | Run the gadget as the person who added it configured it | Saved by Jira with the dashboard, not in app storage | Until changed, or the gadget or app is removed |
+| Exports (CSV, Excel, PNG) | Let the user save a report | Created in the user's browser and saved to their device; not sent anywhere | On the user's device, under their organisation's control |
+| Operational log lines: which part of the app failed and the status code, never the query, field values or Jira's error text | Diagnose problems | Atlassian's Forge logging | As set by Atlassian |
+
+**Who sees what:** every Jira call is made as the person viewing the dashboard. Each viewer sees only the issues their own Jira permissions, issue security levels and filter sharing allow; the app never reads Jira with permissions of its own.
+
+**Personal data:** the app stores no personal data. Display names are shown only to viewers who may already see those issues in Jira, and never email addresses.
+
+**Your choices:** the person who adds the gadget decides which issues it includes, which fields it uses and whether exports include comments and attachment details; Jira administrators decide who can view each dashboard.
+
+**Security:** the app has one permission, `read:jira-work`, only reads from Jira and makes no calls outside Atlassian. Error messages show no technical details, and CSV exports neutralise cells that a spreadsheet could run as formulas.
+
 ## Who receives data
 
 - **Atlassian.** The apps run on Atlassian's Forge platform, which hosts their functions, storage and logs under [Atlassian's privacy policy](https://www.atlassian.com/legal/privacy-policy).
@@ -123,4 +148,4 @@ We will post changes to this policy on this page with a new "Last updated" date.
 
 ---
 
-[Support SLA](./sla.html) · End-user terms: [Cloud Connector for Jira](./jira-cloud-connector-docs/end-user-terms.html) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/end-user-terms.html) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/end-user-terms.html)
+[Support SLA](./sla.html) · End-user terms: [Cloud Connector for Jira](./jira-cloud-connector-docs/end-user-terms.html) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/end-user-terms.html) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/end-user-terms.html) · [Project Reports for Jira Cloud](./jira-project-reports-docs/end-user-terms.html)
