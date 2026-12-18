@@ -1,0 +1,43 @@
+---
+layout: default
+title: Product guide
+---
+
+[Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
+
+# Project Reports for Jira Cloud – Product guide
+
+*Last updated: 18 December 2026 · Rahul Savaikar*
+
+## How the figures are calculated
+
+| Figure | Definition |
+|---|---|
+| Created | Issues created in the period. |
+| Resolved | Issues with a resolution date in the period. |
+| Open now | Issues whose status is not in the *Done* category. |
+| Overdue | Open issues whose due date is before today. |
+| Unassigned | Open issues with no assignee. |
+| Lead time | From created to resolved, for issues resolved in the period. Shown as the median, with the average beside it. |
+| Cycle time | From the first move out of a *To Do* status to resolved, for issues resolved in the period. Issues that never left *To Do* before being resolved are left out. |
+| Trend | Created and resolved issues for each week (starting Monday) or month, and how many were open at the end of each. |
+
+The figures are calculated from the issues that the gadget's settings select and that the viewer may see, with the filters on screen applied.
+
+## Requirements
+
+Jira Cloud. Works with Jira Software projects and with service projects. Sprint breakdowns need Jira Software's Sprint field.
+
+## Security and privacy
+
+- The app reads Jira as the person viewing the dashboard, so issue security, project permissions and filter sharing all apply.
+- Permission scope: `read:jira-work` only.
+- Runs on Atlassian: there are no outbound calls and no remote back end.
+- No issue data is stored. The gadget's settings are saved by Jira with your dashboard.
+- Error messages never quote your JQL or field values.
+
+## Limits
+
+- Up to 5,000 issues for each gadget. Narrow the issues if the gadget says it reached the limit.
+- The on-screen issue list shows 200 issues, PNG tables show 60 rows, and CSV and Excel exports contain all of them.
+- Up to 500 comments for each issue in exports.
