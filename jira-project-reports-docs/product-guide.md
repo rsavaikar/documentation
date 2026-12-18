@@ -13,8 +13,8 @@ title: Product guide
 
 | Figure | Definition |
 |---|---|
-| Created | Issues created in the period. |
-| Resolved | Issues with a resolution date in the period. |
+| Created | Issues created in the period, with the change from the previous period. |
+| Resolved | Issues with a resolution date in the period, with the change from the previous period. |
 | Open now | Issues whose status is not in the *Done* category. |
 | Overdue | Open issues whose due date is before today. |
 | Unassigned | Open issues with no assignee. |

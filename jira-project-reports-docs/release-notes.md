@@ -13,6 +13,15 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 18 December 2026 – 1.2.0
+
+- **Custom dates:** choose a From and a To day as the period, in the settings or on the gadget.
+- **One-line summary** above the key figures and on PNG exports, such as *Last 3 months: 20 created, 4 resolved. 16 open now, 6 of them overdue.*
+- **Better or worse at a glance:** *Created* and *Resolved* show the change from the previous period.
+- **Click a figure to see its issues:** *Created*, *Resolved*, *Open now*, *Overdue* and *Unassigned* open those issues in the Issues view.
+- **Less to read:** breakdowns where every issue has the same value are hidden, the less used ones sit under **More breakdowns**, and the trend starts at the first week or month with issues.
+- **Simpler settings:** the basics are at the top and the rest is under **Advanced settings**.
+
 ## 18 December 2026 – 1.1.1
 
 - **Settings check:** an unknown field or project in the query is now reported with Jira's reason, for example *Field 'x' does not exist*, instead of "Works. About 0 issues".
