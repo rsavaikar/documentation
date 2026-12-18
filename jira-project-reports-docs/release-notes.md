@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 18 December 2026 – 1.2.1
+
+- **Custom dates:** until both days are chosen, the report covers all loaded issues and says so, with *Choose both dates* beside the date boxes.
+
 ## 18 December 2026 – 1.2.0
 
 - **Custom dates:** choose a From and a To day as the period, in the settings or on the gadget.
