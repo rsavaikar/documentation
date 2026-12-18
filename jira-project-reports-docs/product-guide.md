@@ -18,8 +18,8 @@ title: Product guide
 | Open now | Issues whose status is not in the *Done* category. |
 | Overdue | Open issues whose due date is before today. |
 | Unassigned | Open issues with no assignee. |
-| Lead time | From created to resolved, for issues resolved in the period. Shown as the median, with the average beside it. |
-| Cycle time | From the first move out of a *To Do* status to resolved, for issues resolved in the period. Issues that never left *To Do* before being resolved are left out. |
+| Time to resolve | From created to resolved, for issues resolved in the period. Shown as the typical (median) value, with the average beside it. |
+| Time in work | From when work started — the first move out of a *To Do* status, such as to *In Progress* — to resolved, for issues resolved in the period. Shown the same way. Issues that never left *To Do* before being resolved are left out. |
 | Trend | Created and resolved issues for each week (starting Monday) or month, and how many were open at the end of each. |
 
 The figures are calculated from the issues that the gadget's settings select and that the viewer may see, with the filters on screen applied.
