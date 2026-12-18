@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 18 December 2026 – 1.1.1
+
+- **Settings check:** an unknown field or project in the query is now reported with Jira's reason, for example *Field 'x' does not exist*, instead of "Works. About 0 issues".
+
 ## 18 December 2026 – 1.1.0
 
 - **Languages:** the gadget now speaks Norwegian, German and Arabic as well as English, following each person's Jira language. Arabic reads right to left, including the chart and the PNG export.
