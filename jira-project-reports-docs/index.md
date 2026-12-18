@@ -18,6 +18,9 @@ Every viewer sees only the issues their own Jira permissions allow. The app runs
 - [Troubleshooting](./troubleshooting.html): messages you may see and what to do.
 - [Release notes](./release-notes.html): what changed in each update.
 
-## Support
+## Support and policies
 
-See [Support](../support.html) and name "Project Reports for Jira Cloud" in the subject.
+- [Support](./support.html) — Contact details and what to include when you ask for help.
+- [Support SLA](../sla.html) — Support hours, response targets and security fixes.
+- [Privacy policy](../privacy-policy.html#project-reports-for-jira-cloud) — Data processing, storage and security.
+- [End-user terms](./end-user-terms.html) — Terms governing use of Project Reports for Jira Cloud.

@@ -3,7 +3,7 @@ layout: default
 title: Support
 ---
 
-[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
+[Home](./) · [Cloud Connector for Jira](./jira-cloud-connector-docs/) · [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) · [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) · [Project Reports for Jira Cloud](./jira-project-reports-docs/) · [Support](./support.html) · [Support SLA](./sla.html) · [Privacy policy](./privacy-policy.html)
 
 # Support – Silverfox Labs
 
@@ -18,6 +18,7 @@ Many questions are answered in each app's troubleshooting guide:
 | Cloud Connector for Jira | [Troubleshooting](./jira-cloud-connector-docs/troubleshooting.html) | [Support details](./jira-cloud-connector-docs/support.html) |
 | Portal Fields for JSM Cloud | [Troubleshooting](./jira-portal-fields-docs/troubleshooting.html) | [Support details](./jira-portal-fields-docs/support.html) |
 | KPI Dashboard Gadget | [Troubleshooting](./kpi-dashboard-gadget-docs/troubleshooting.html) | [Support details](./kpi-dashboard-gadget-docs/support.html) |
+| Project Reports for Jira Cloud | [Troubleshooting](./jira-project-reports-docs/troubleshooting.html) | [Support details](./jira-project-reports-docs/support.html) |
 
 ## What to include
 

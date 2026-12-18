@@ -3,7 +3,7 @@ layout: default
 title: Release notes
 ---
 
-[Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
+[Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html) · [Support](./support.html)
 
 # Project Reports for Jira Cloud – Release notes
 
@@ -12,6 +12,13 @@ title: Release notes
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5.
 
 None of these releases needed new permissions.
+
+## 18 December 2026 – 1.0.1
+
+- **Issues tab:** long issue types, assignees and status names wrap, so the due and updated dates stay visible in a narrow gadget.
+- **Grouping by a built-in field** such as Issue Type or Status no longer shows its breakdown, filter and export column twice.
+- **PNG export:** number headings line up with their numbers.
+- New pages: [Support](./support.html) and [End-user terms](./end-user-terms.html), and a section in the [privacy policy](../privacy-policy.html#project-reports-for-jira-cloud).
 
 ## 18 December 2026 – 1.0.0
 
