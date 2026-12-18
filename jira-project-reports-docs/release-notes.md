@@ -13,6 +13,12 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 18 December 2026 – 1.1.0
+
+- **Languages:** the gadget now speaks Norwegian, German and Arabic as well as English, following each person's Jira language. Arabic reads right to left, including the chart and the PNG export.
+- **Clearer time figures:** *Lead time* is now **Time to resolve** (from created to resolved) and *Cycle time* is **Time in work** (from when work started, such as the first move to *In Progress*, to resolved). Each tile shows the typical value with the average beside it, and a short explanation sits under the tiles. Export columns are renamed to match.
+- **Settings check:** when Jira rejects a query, **Check** now shows Jira's own reason, so you can see what to fix. Only the person editing the gadget sees it.
+
 ## 18 December 2026 – 1.0.1
 
 - **Issues tab:** long issue types, assignees and status names wrap, so the due and updated dates stay visible in a narrow gadget.

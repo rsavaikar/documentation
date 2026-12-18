@@ -32,7 +32,7 @@ Support is provided by email at [support@rahulsavaikar.atlassian.net](mailto:sup
 
 ## 5. No warranty
 
-The app is provided "as is" and "as available", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement. We do not guarantee that the figures, charts or exports are uninterrupted, complete or error-free; for example, a gadget includes at most 5,000 issues, and cycle time starts at the first move to an in-progress status that Jira's history records. Jira remains the source of truth for your issues.
+The app is provided "as is" and "as available", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement. We do not guarantee that the figures, charts or exports are uninterrupted, complete or error-free; for example, a gadget includes at most 5,000 issues, and time in work starts at the first move out of a To Do status that Jira's history records. Jira remains the source of truth for your issues.
 
 ## 6. Limitation of liability
 

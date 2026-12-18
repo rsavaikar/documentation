@@ -85,7 +85,7 @@ Every app runs entirely on Atlassian's Forge platform. Its availability depends 
 ### Project Reports for Jira Cloud
 
 - **Critical** includes the gadget failing to load for all users of a site, and a viewer seeing issues their Jira permissions don't allow.
-- Not covered: the gadget's projects, queries and fields, which the person who adds it sets, and differences between its cycle time and other definitions of when work starts.
+- Not covered: the gadget's projects, queries and fields, which the person who adds it sets, and differences between its time in work and other definitions of when work starts.
 
 ## Changes
 
