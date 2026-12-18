@@ -5,7 +5,7 @@ title: Product guide
 
 [Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
 
-# Project Reports – Product guide
+# Project Reports for Jira Cloud – Product guide
 
 *Last updated: 18 December 2026 · Rahul Savaikar*
 

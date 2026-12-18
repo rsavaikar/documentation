@@ -5,7 +5,7 @@ title: Release notes
 
 [Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
 
-# Project Reports – Release notes
+# Project Reports for Jira Cloud – Release notes
 
 *Last updated: 18 December 2026 · Rahul Savaikar*
 

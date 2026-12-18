@@ -5,7 +5,7 @@ title: Troubleshooting
 
 [Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
 
-# Project Reports – Troubleshooting
+# Project Reports for Jira Cloud – Troubleshooting
 
 *Last updated: 18 December 2026 · Rahul Savaikar*
 

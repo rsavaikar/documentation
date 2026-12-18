@@ -5,14 +5,14 @@ title: User guide
 
 [Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
 
-# Project Reports – User guide
+# Project Reports for Jira Cloud – User guide
 
 *Last updated: 18 December 2026 · Rahul Savaikar*
 
 ## Add the gadget
 
 1. Open a dashboard you own (or create one), then select **Edit**.
-2. Select **Add gadget**, search for **Project Reports** and add it.
+2. Select **Add gadget**, search for **Project Reports for Jira Cloud** and add it.
 3. The gadget opens its settings. Fill them in and select **Save**.
 
 To change the settings later, edit the dashboard, open the gadget's menu (**⋯**) and select **Configure**.
