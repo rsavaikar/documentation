@@ -1,0 +1,21 @@
+---
+layout: default
+title: Troubleshooting
+---
+
+[Home](./) · [User guide](./user-guide.html) · [Product guide](./product-guide.html) · [Troubleshooting](./troubleshooting.html) · [Release notes](./release-notes.html)
+
+# Project Reports – Troubleshooting
+
+*Last updated: 18 December 2026 · Rahul Savaikar*
+
+| Message | What to do |
+|---|---|
+| *Choose the issues for this gadget…* | The gadget has no settings yet. Edit the dashboard, open the gadget's menu (⋯) and select **Configure**. |
+| *Loading issues failed: Jira rejected the query.* | The JQL or filter no longer works, for example because a field or project was renamed. Open the settings and select **Check**. |
+| *…you do not have permission* / *not found, or not shared with you* | You cannot see the filter or projects chosen in the settings. Ask the dashboard owner to share the filter with you. |
+| *Jira is busy* | Jira is limiting requests. Wait a minute and select **Refresh**. |
+| *Showing the first 5,000 issues* | Narrow the issues in the settings, for example with `updated >= -12M`. |
+| *Some comments or attachments could not be read* | Some issues changed or were deleted after the list loaded. Refresh and export again. |
+| The Customer view asks for a field | Choose a **Group by** field under *Customer reporting* in the settings. |
+| Cycle time shows "–" | No issue in the period moved out of a *To Do* status before being resolved, or **Calculate cycle time** is off. |

@@ -12,6 +12,7 @@ Guides, policies and support for each app.
 - [Cloud Connector for Jira](./jira-cloud-connector-docs/) — Sync issues, fields, statuses, comments and attachments between Jira Cloud sites, without sharing credentials.
 - [Portal Fields for JSM Cloud](./jira-portal-fields-docs/) — Show customers the request fields they ask about, with charts and exports, on the Jira Service Management portal.
 - [KPI Dashboard Gadget](./kpi-dashboard-gadget-docs/) — Support KPIs and partner case overviews on Jira dashboards, calculated live from a JQL query or saved filter, with each viewer's own permissions.
+- [Project Reports](./jira-project-reports-docs/) — Management and customer reporting for Jira projects on dashboards: key figures, trends, breakdowns and CSV, Excel and PNG exports, with each viewer's own permissions.
 
 ## Policies for all apps
 
