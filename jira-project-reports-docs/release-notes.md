@@ -13,6 +13,11 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 19 December 2026 – 1.3.0
+
+- **Choose several values in a filter:** Status, Issue type, Priority, Assignee and the other filters are now lists with tick boxes. An issue is shown when it has any of the ticked values in every filter you use.
+- **Custom dates without an end date:** only **From** is needed. Leave **To** empty and the report runs up to today, also on later days.
+
 ## 19 December 2026 – 1.2.2
 
 - **Saved filter search:** the settings now list only the filters whose name contains what you typed. Before, typing *Filter for Sales* listed every filter with any of those words in its name.
