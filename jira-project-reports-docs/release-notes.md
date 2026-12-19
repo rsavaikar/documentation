@@ -7,11 +7,16 @@ title: Release notes
 
 # Project Reports for Jira Cloud – Release notes
 
-*Last updated: 18 December 2026 · Rahul Savaikar*
+*Last updated: 19 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5.
 
 None of these releases needed new permissions.
+
+## 19 December 2026 – 1.2.2
+
+- **Saved filter search:** the settings now list only the filters whose name contains what you typed. Before, typing *Filter for Sales* listed every filter with any of those words in its name.
+- When no saved filter matches, the list now says so.
 
 ## 18 December 2026 – 1.2.1
 
