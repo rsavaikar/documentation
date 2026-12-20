@@ -13,6 +13,11 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 20 December 2026 – 1.3.2
+
+- **Customer view works again when you pick one customer:** clicking a line in the table, or choosing from the list, left the gadget empty. It now opens that customer's report, whichever field you group by (for example Reporter).
+- **Issues follows your choice:** open **Issues** from one customer's report and it shows that customer's issues. **Clear filters** shows all of them again.
+
 ## 20 December 2026 – 1.3.1
 
 - **Large Excel exports finish again:** an export with a lot of text, for example one that includes comments, could stay on "Preparing export…" and never finish. It now completes normally.
