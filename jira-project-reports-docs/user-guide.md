@@ -38,6 +38,8 @@ Each option has a short instruction under it in the gadget too. The basics (whic
 
 ## The three views
 
+Each view has its own tab colour: **Management** is blue, **Customer** is purple and **Issues** is orange. The open tab is filled with its colour.
+
 - **Management**: a one-line summary (for example *Last 3 months: 20 created, 4 resolved. 16 open now, 6 of them overdue.*), key-figure tiles, the trend chart and breakdowns.
   - *Created* and *Resolved* show the change from the previous period, such as *▲ 2 vs previous period*. The previous period is as long as the one you chose and ends where it starts; for the last 3 months it is the 3 months before, up to the same day.
   - Click *Created*, *Resolved*, *Open now*, *Overdue* or *Unassigned* to see those issues in the Issues view. **Show all issues** there returns to the full list.

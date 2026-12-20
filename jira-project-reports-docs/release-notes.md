@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 20 December 2026 – 1.4.2
+
+- **Tab colours:** each tab now has its own colour, so the views are easier to tell apart: Management is blue, the Customer view (named after your group-by field) is purple and Issues is orange. The colours follow Jira's light and dark themes.
+
 ## 20 December 2026 – 1.4.1
 
 - **Fixed: breakdowns missing from the PNG export.** The image of the Management view only had Status, Issue type and Assignee. It now has every breakdown on screen, including those under **More breakdowns** when they are open.
