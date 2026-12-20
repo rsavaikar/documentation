@@ -7,7 +7,7 @@ title: User guide
 
 # Project Reports for Jira Cloud – User guide
 
-*Last updated: 19 December 2026 · Rahul Savaikar*
+*Last updated: 20 December 2026 · Rahul Savaikar*
 
 ## Add the gadget
 
