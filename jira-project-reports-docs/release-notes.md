@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 20 December 2026 – 1.4.1
+
+- **Fixed: breakdowns missing from the PNG export.** The image of the Management view only had Status, Issue type and Assignee. It now has every breakdown on screen, including those under **More breakdowns** when they are open.
+
 ## 20 December 2026 – 1.4.0
 
 - **Report on several customers at once:** the list in the Customer view (named after your group-by field, for example Reporter) now has tick boxes. Tick several to see their combined figures, trend and issues, with a line for each.
