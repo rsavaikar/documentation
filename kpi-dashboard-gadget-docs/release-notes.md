@@ -7,9 +7,13 @@ title: Release notes
 
 # KPI Dashboard Gadget – Release notes
 
-*Last updated: 7 December 2026 · Rahul Savaikar*
+*Last updated: 20 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5. None of these releases needed new permissions.
+
+## 20 December 2026
+
+**All gadgets: saved filter search.** The settings now list only the filters whose name contains what you typed. Before, typing *Filter for Sales* listed every filter with any of those words in its name.
 
 ## 5 December 2026
 
