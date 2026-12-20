@@ -44,7 +44,7 @@ Each option has a short instruction under it in the gadget too. The basics (whic
   - Breakdowns by status, issue type, priority, assignee and your customer field come first; component, fix version, label, sprint and parent/epic are under **More breakdowns**. A breakdown where every issue has the same value is left out. Click a bar to filter by it, and click it again to clear the filter.
   - The filter boxes above take several values: open one and tick what you want. An issue is shown when it has any of the ticked values in every filter you use, for example status *Open* or *In Progress*, and priority *High*.
   - The trend starts at the first week or month that has issues.
-- **Customer** (named after your group-by field): first a table with one line per customer (issues, open, created and resolved in the period, overdue, typical time to resolve). Click a line, or pick a customer from the list, to see that customer's own report: tiles, trend and issue list. If you then open **Issues**, it shows the same customer's issues; **Clear filters** shows all of them again.
+- **Customer** (named after your group-by field): first a table with one line per customer (issues, open, created and resolved in the period, overdue, typical time to resolve) and the created and resolved trend for all of them. Click a line, or tick one or more customers in the list, to see a report for just those: tiles, trend and issue list, with a line per customer when you chose several. Your choice is also a filter on **Management** and **Issues**. Tick **All (summary)** or select **Clear filters** to see everyone again.
 - **Issues**: the issue list with search. Overdue due dates are shown in red. Click a key to open the issue.
 
 ## Languages

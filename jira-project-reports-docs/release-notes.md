@@ -13,6 +13,12 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 20 December 2026 – 1.4.0
+
+- **Report on several customers at once:** the list in the Customer view (named after your group-by field, for example Reporter) now has tick boxes. Tick several to see their combined figures, trend and issues, with a line for each.
+- **Trend in the summary:** **All (summary)** now also shows the created and resolved chart, on screen and in the PNG export.
+- **One choice for all views:** the customers you tick stay selected when you open Management or Issues, where they appear as a filter.
+
 ## 20 December 2026 – 1.3.2
 
 - **Customer view works again when you pick one customer:** clicking a line in the table, or choosing from the list, left the gadget empty. It now opens that customer's report, whichever field you group by (for example Reporter).
