@@ -7,11 +7,16 @@ title: Release notes
 
 # Project Reports for Jira Cloud – Release notes
 
-*Last updated: 19 December 2026 · Rahul Savaikar*
+*Last updated: 20 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5.
 
 None of these releases needed new permissions.
+
+## 20 December 2026 – 1.3.0
+
+- **Choose several values in a filter:** Status, Issue type, Priority, Assignee and the other filters are now lists with tick boxes. An issue is shown when it has any of the ticked values in every filter you use.
+- **Custom dates without an end date:** only **From** is needed. Leave **To** empty and the report runs up to today, also on later days.
 
 ## 19 December 2026 – 1.2.2
 
