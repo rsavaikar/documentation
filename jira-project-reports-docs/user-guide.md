@@ -57,4 +57,4 @@ Each view has **Export: CSV · Excel · PNG**. Exports contain the issues that t
 
 - **CSV**: UTF-8 and comma-separated. It opens correctly in Excel, Google Sheets and Numbers. Cells that could run as spreadsheet formulas are neutralised.
 - **Excel**: an *Issues* sheet, plus *Comments* and *Attachments* sheets when those are switched on.
-- **PNG**: an image of the view with its title, the period, the filters and the date, ready to paste into a slide or an e-mail.
+- **PNG**: an image of the view with its title, the period, the filters and the date, ready to paste into a slide or an e-mail. For **Management** it holds the breakdowns you see on screen, so open **More breakdowns** first to include those too. Each breakdown lists up to ten values.
