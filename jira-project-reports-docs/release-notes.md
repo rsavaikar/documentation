@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 20 December 2026 – 1.3.1
+
+- **Large Excel exports finish again:** an export with a lot of text, for example one that includes comments, could stay on "Preparing export…" and never finish. It now completes normally.
+
 ## 20 December 2026 – 1.3.0
 
 - **Choose several values in a filter:** Status, Issue type, Priority, Assignee and the other filters are now lists with tick boxes. An issue is shown when it has any of the ticked values in every filter you use.
