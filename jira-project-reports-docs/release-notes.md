@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 21 December 2026 – 1.4.7
+
+- **Fixed: opening an issue in a new tab.** A middle-click or Ctrl+click on an issue key opened a page saying *Invalid URL*. It now opens the issue in a new tab; a normal click still opens it as before.
+
 ## 21 December 2026 – 1.4.6
 
 - **Clear message for an unusable filter:** when the saved filter is deleted or not shared with the viewer, the gadget now says so in red: *No permissions to view, or the filter is deleted.* Jira answers the same for both cases, so the gadget can't tell which. With no filter chosen, it says *No filter selected.* Before, both showed *No issues match*.
