@@ -13,6 +13,8 @@ title: Troubleshooting
 |---|---|
 | *Choose the issues for this gadget…* | The gadget has no settings yet. Edit the dashboard, open the gadget's menu (⋯) and select **Configure**. |
 | *Loading issues failed: Jira rejected the query.* | The JQL or filter no longer works, for example because a field or project was renamed. Open the settings and select **Check**: it shows Jira's own reason, such as the field it doesn't recognise. |
+| *No permissions to view, or the filter is deleted.* (in red) | The saved filter chosen in the settings was deleted, or it isn't shared with you. Jira gives the same answer for both, so the gadget can't tell which. Ask the dashboard owner to share the filter with you, or to choose another one in the settings. |
+| *No filter selected.* (in red) | The settings use a saved filter but none is chosen. Edit the gadget and choose one. |
 | *…you do not have permission* / *not found, or not shared with you* | You cannot see the filter or projects chosen in the settings. Ask the dashboard owner to share the filter with you. |
 | *Jira is busy* | Jira is limiting requests. Wait a minute and select **Refresh**. |
 | *Showing the first 5,000 issues* | Narrow the issues in the settings, for example with `updated >= -12M`. |

@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 21 December 2026 – 1.4.6
+
+- **Clear message for an unusable filter:** when the saved filter is deleted or not shared with the viewer, the gadget now says so in red: *No permissions to view, or the filter is deleted.* Jira answers the same for both cases, so the gadget can't tell which. With no filter chosen, it says *No filter selected.* Before, both showed *No issues match*.
+
 ## 21 December 2026 – 1.4.5
 
 - **Remove extra export columns easily:** in the gadget settings, the fields chosen under **Extra columns in exports** are shown below the list, each with an **×** to remove it, and **Clear all** removes them all. This also removes a field that no longer appears in the list.
