@@ -30,7 +30,7 @@ Each option has a short instruction under it in the gadget too. The basics (whic
 | **Trend by** | Week or month buckets for the trend chart. |
 | **Show time in work** | Time in work counts from when work started (the first move out of *To Do*, such as to *In Progress*) to resolved. It reads each issue's history, so turn it off if a very large report loads slowly. |
 | **Customer reporting – Group by** | The field that names your customer or organisation: a custom field such as "Customer", or Component, Label, Fix version and so on. |
-| **Extra columns in exports** | Up to 20 more fields to add to the CSV and Excel exports. |
+| **Extra columns in exports** | Up to 20 more fields to add to the CSV and Excel exports. The fields you chose are listed below the list: select **×** on one to remove it, or **Clear all** to remove them all. |
 | **Comments and attachments in exports** | Adds comments (author, date, text) and attachments (file name, size, author, date and a link into Jira) to the exports. They load only when you export. **Leave out internal and restricted comments** is on by default; keep it on for customer exports. |
 | **Refresh automatically** | Reloads the issues every 15, 30 or 60 minutes while the dashboard is open. |
 
