@@ -7,11 +7,15 @@ title: Release notes
 
 # Project Reports for Jira Cloud – Release notes
 
-*Last updated: 20 December 2026 · Rahul Savaikar*
+*Last updated: 21 December 2026 · Rahul Savaikar*
 
 Updates install automatically. If a dashboard still shows the previous version, press Ctrl+F5.
 
 None of these releases needed new permissions.
+
+## 21 December 2026 – 1.4.3
+
+- **Expand and collapse long breakdowns:** a breakdown with more than ten values, such as Assignee or Label, shows the first ten and a **Show all** button with the full count. **Show fewer** collapses it again.
 
 ## 20 December 2026 – 1.4.2
 
