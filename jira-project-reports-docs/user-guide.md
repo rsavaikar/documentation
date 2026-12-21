@@ -7,7 +7,7 @@ title: User guide
 
 # Project Reports for Jira Cloud – User guide
 
-*Last updated: 20 December 2026 · Rahul Savaikar*
+*Last updated: 21 December 2026 · Rahul Savaikar*
 
 ## Add the gadget
 
@@ -43,7 +43,7 @@ Each view has its own tab colour: **Management** is blue, **Customer** is purple
 - **Management**: a one-line summary (for example *Last 3 months: 20 created, 4 resolved. 16 open now, 6 of them overdue.*), key-figure tiles, the trend chart and breakdowns.
   - *Created* and *Resolved* show the change from the previous period, such as *▲ 2 vs previous period*. The previous period is as long as the one you chose and ends where it starts; for the last 3 months it is the 3 months before, up to the same day.
   - Click *Created*, *Resolved*, *Open now*, *Overdue* or *Unassigned* to see those issues in the Issues view. **Show all issues** there returns to the full list.
-  - Breakdowns by status, issue type, priority, assignee and your customer field come first; component, fix version, label, sprint and parent/epic are under **More breakdowns**. A breakdown where every issue has the same value is left out. Click a bar to filter by it, and click it again to clear the filter.
+  - Breakdowns by status, issue type, priority, assignee and your customer field come first; component, fix version, label, sprint and parent/epic are under **More breakdowns**. A breakdown where every issue has the same value is left out. A breakdown shows its first ten values; when it has more, select **Show all** at its top to see them all and **Show fewer** to go back. Click a bar to filter by it, and click it again to clear the filter.
   - The filter boxes above take several values: open one and tick what you want. An issue is shown when it has any of the ticked values in every filter you use, for example status *Open* or *In Progress*, and priority *High*.
   - The trend starts at the first week or month that has issues.
 - **Customer** (named after your group-by field): first a table with one line per customer (issues, open, created and resolved in the period, overdue, typical time to resolve) and the created and resolved trend for all of them. Click a line, or tick one or more customers in the list, to see a report for just those: tiles, trend and issue list, with a line per customer when you chose several. Your choice is also a filter on **Management** and **Issues**. Tick **All (summary)** or select **Clear filters** to see everyone again.
