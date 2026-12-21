@@ -47,7 +47,7 @@ Each view has its own tab colour: **Management** is blue, **Customer** is purple
   - The filter boxes above take several values: open one and tick what you want. An issue is shown when it has any of the ticked values in every filter you use, for example status *Open* or *In Progress*, and priority *High*.
   - The trend starts at the first week or month that has issues.
 - **Customer** (named after your group-by field): first a table with one line per customer (issues, open, created and resolved in the period, overdue, typical time to resolve) and the created and resolved trend for all of them. Click a line, or tick one or more customers in the list, to see a report for just those: tiles, trend and issue list, with a line per customer when you chose several. Your choice is also a filter on **Management** and **Issues**. Tick **All (summary)** or select **Clear filters** to see everyone again.
-- **Issues**: the issue list with search. Overdue due dates are shown in red. Click a key to open the issue.
+- **Issues**: the issue list with search. Overdue due dates are shown in red. Click a key to open the issue, or middle-click or Ctrl+click it (Cmd+click on a Mac) to open it in a new tab.
 
 ## Languages
 
