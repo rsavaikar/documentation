@@ -13,6 +13,14 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 21 December 2026 – 1.4.5
+
+- **Remove extra export columns easily:** in the gadget settings, the fields chosen under **Extra columns in exports** are shown below the list, each with an **×** to remove it, and **Clear all** removes them all. This also removes a field that no longer appears in the list.
+
+## 21 December 2026 – 1.4.4
+
+- **Clearer time tiles:** a time under a day is now shown in hours, such as *< 1 h* or *5 h*, instead of *0.0 d*. **Time to resolve** and **Time in work** also say how many issues they are based on, since Time in work leaves out issues that never left *To Do*.
+
 ## 21 December 2026 – 1.4.3
 
 - **Expand and collapse long breakdowns:** a breakdown with more than ten values, such as Assignee or Label, shows the first ten and a **Show all** button with the full count. **Show fewer** collapses it again.
