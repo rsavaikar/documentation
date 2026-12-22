@@ -33,7 +33,7 @@ Jira Cloud. Works with Jira Software projects and with service projects. Sprint 
 - The app reads Jira as the person viewing the dashboard, so issue security, project permissions and filter sharing all apply.
 - Permission scope: `read:jira-work` only.
 - Runs on Atlassian: there are no outbound calls and no remote back end.
-- No issue data is stored. The gadget's settings are saved by Jira with your dashboard.
+- No issue data is stored. The gadget's settings are saved by Jira with your dashboard. The period and *Trend by* you pick on the gadget are remembered in your own browser.
 - Error messages never quote your JQL or field values.
 
 ## Limits

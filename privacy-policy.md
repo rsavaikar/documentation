@@ -10,7 +10,7 @@ redirect_from:
 
 # Privacy policy – Silverfox Labs
 
-*Last updated: 18 December 2026 · Rahul Savaikar*
+*Last updated: 22 December 2026 · Rahul Savaikar*
 
 This policy covers the free Atlassian Cloud apps published by Rahul Savaikar ("we"), each built on Atlassian Forge:
 
@@ -109,6 +109,7 @@ The gadget reads issues from your Jira site as the person viewing the dashboard 
 | Attachment details: file name, size, author's display name, date and link, never the file itself (only when switched on) | Add an attachment list to CSV and Excel exports | Read when a user exports, as that user, and placed in the export in their browser | Not stored by the app |
 | Names and keys of projects, and names of saved filters (gadget settings) | List the projects and filters to choose from | Read when the settings open and shown to the person editing the gadget | The chosen projects, filter or JQL are saved with the gadget's settings |
 | Gadget settings: projects, saved filter or JQL, title, period, group-by and extra fields, export options and refresh interval | Run the gadget as the person who added it configured it | Saved by Jira with the dashboard, not in app storage | Until changed, or the gadget or app is removed |
+| The period, custom dates and *Trend by* a viewer picks on the gadget | Keep the choice after a refresh | The viewer's own browser storage (not a cookie); not sent anywhere | Until the viewer goes back to the default, or clears their browser data |
 | Exports (CSV, Excel, PNG) | Let the user save a report | Created in the user's browser and saved to their device; not sent anywhere | On the user's device, under their organisation's control |
 | Operational log lines: which part of the app failed and the status code, never the query, field values or Jira's error text | Diagnose problems | Atlassian's Forge logging | As set by Atlassian |
 
