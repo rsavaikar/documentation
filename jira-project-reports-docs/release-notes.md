@@ -13,6 +13,10 @@ Updates install automatically. If a dashboard still shows the previous version, 
 
 None of these releases needed new permissions.
 
+## 22 December 2026 – 1.4.8
+
+- **Fixed: custom dates lost after a refresh.** The period, custom dates and **Trend by** you pick on the gadget now stay after you refresh the gadget or the page. They are remembered in your own browser, per gadget, so other viewers still see the default from the settings. When someone saves a different default in the settings, that one applies again.
+
 ## 21 December 2026 – 1.4.7
 
 - **Fixed: opening an issue in a new tab.** A middle-click or Ctrl+click on an issue key opened a page saying *Invalid URL*. It now opens the issue in a new tab; a normal click still opens it as before.
